@@ -1,0 +1,72 @@
+baseURL = 'https://gherman25.github.io/'
+locale = 'en-us'
+title = 'Gabe Herman'
+theme = 'PaperMod'
+
+enableRobotsTXT = true
+buildDrafts = false
+buildFuture = false
+buildExpired = false
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = 'production'
+  title = 'Gabe Herman'
+  description = 'Personal site of Gabe Herman — systems engineer focused on state estimation, signal processing, and ML.'
+  ShowReadingTime = false
+  ShowShareButtons = false
+  ShowPostNavLinks = false
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowToc = false
+  disableSpecial1stPost = true
+  hidemeta = true
+  ShowWordCount = false
+  defaultTheme = 'auto'
+
+  [params.profileMode]
+    enabled = true
+    title = 'Gabe Herman'
+    subtitle = 'Systems Engineer — state estimation, signal processing, ML'
+    imageUrl = '/images/profile.jpg'
+    imageWidth = 150
+    imageHeight = 150
+    imageTitle = 'Gabe Herman'
+    buttons = [
+      { name = 'CV', url = 'cv' },
+      { name = 'Projects', url = 'projects' },
+    ]
+
+  [[params.socialIcons]]
+    name = 'github'
+    url = 'https://github.com/gherman25'
+
+  [[params.socialIcons]]
+    name = 'linkedin'
+    url = 'https://www.linkedin.com/in/gabriel-herman-12b47118b/'
+
+  [[params.socialIcons]]
+    name = 'email'
+    url = 'mailto:g.m.herman@wustl.edu'
+
+[menu]
+  [[menu.main]]
+    identifier = 'cv'
+    name = 'CV'
+    url = '/cv/'
+    weight = 10
+
+  [[menu.main]]
+    identifier = 'projects'
+    name = 'Projects'
+    url = '/projects/'
+    weight = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false

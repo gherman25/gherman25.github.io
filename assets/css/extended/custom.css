@@ -1,0 +1,39 @@
+:root {
+    --site-font-size-base: 18px;
+    --site-font-size-h1: 40px;
+    --site-font-size-h2: 32px;
+    --site-font-size-h3: 24px;
+    --site-font-size-h4: 16px;
+    --site-font-size-h5: 14px;
+    --site-font-size-h6: 12px;
+}
+
+body {
+    font-size: var(--site-font-size-base);
+}
+
+.post-title,
+.page-header h1,
+.profile_inner h1 {
+    font-size: var(--site-font-size-h1);
+}
+
+.md-content h2 {
+    font-size: var(--site-font-size-h2);
+}
+
+.md-content h3 {
+    font-size: var(--site-font-size-h3);
+}
+
+.md-content h4 {
+    font-size: var(--site-font-size-h4);
+}
+
+.md-content h5 {
+    font-size: var(--site-font-size-h5);
+}
+
+.md-content h6 {
+    font-size: var(--site-font-size-h6);
+}

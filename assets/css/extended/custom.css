@@ -1,15 +1,16 @@
 :root {
-    --site-font-size-base: 18px;
-    --site-font-size-h1: 40px;
-    --site-font-size-h2: 32px;
-    --site-font-size-h3: 24px;
-    --site-font-size-h4: 16px;
-    --site-font-size-h5: 14px;
-    --site-font-size-h6: 12px;
+    --site-font-size-base: 16px;
+    --site-font-size-h1: 36px;
+    --site-font-size-h2: 28px;
+    --site-font-size-h3: 21px;
+    --site-font-size-h4: 14px;
+    --site-font-size-h5: 12px;
+    --site-font-size-h6: 11px;
 }
 
 body {
     font-size: var(--site-font-size-base);
+    font-family: 'Space Grotesk', sans-serif;
 }
 
 .post-title,
@@ -36,4 +37,110 @@ body {
 
 .md-content h6 {
     font-size: var(--site-font-size-h6);
+}
+
+/* ---- Dark palette ---- */
+:root[data-theme="dark"] {
+    --theme: rgb(7, 13, 24);
+    --entry: rgb(13, 24, 44);
+    --primary: rgb(226, 228, 233);
+    --secondary: rgb(151, 161, 180);
+    --tertiary: rgb(19, 34, 63);
+    --content: rgb(204, 208, 214);
+    --code-block-bg: rgb(13, 17, 23);
+    --code-bg: rgb(22, 27, 34);
+    --border: rgb(22, 41, 75);
+
+    --accent: rgb(88, 166, 255);
+    --glow-color: rgba(88, 166, 255, 0.08);
+    --glow-size: 700px;
+}
+
+/* ---- Cursor glow ---- */
+.cursor-glow {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    background: radial-gradient(var(--glow-size, 650px) circle at var(--mx, 50%) var(--my, 50%), var(--glow-color, rgba(88, 166, 255, 0.16)), transparent 70%);
+}
+
+[data-theme="light"] .cursor-glow {
+    display: none;
+}
+
+/* ---- Profile bio block ---- */
+.profile-bio {
+    max-width: 480px;
+    text-align: left;
+    color: var(--content);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ---- Sticky sidebar nav (desktop) ---- */
+@media (min-width: 900px) {
+    body {
+        margin-left: 260px;
+    }
+
+    .header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 260px;
+        height: 100vh;
+        box-sizing: border-box;
+        padding: 2.5rem 1.75rem;
+        border-right: 1px solid var(--border);
+        overflow-y: auto;
+        z-index: 10;
+        background: var(--theme);
+    }
+
+    .header-nav {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        line-height: normal;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        height: 100%;
+    }
+
+    #menu.menu {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 2rem;
+        gap: 0.4rem;
+        overflow-x: visible;
+        white-space: normal;
+    }
+
+    #menu.menu li {
+        width: 100%;
+    }
+
+    .menu a {
+        display: block;
+        padding: 0.4rem 0;
+        font-size: 0.95rem;
+        color: var(--secondary);
+    }
+
+    .menu a:hover {
+        color: var(--primary);
+    }
+
+    .menu .active {
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: none;
+        border-left: 2px solid var(--accent);
+        padding-left: 0.75rem;
+        margin-left: -0.75rem;
+    }
 }

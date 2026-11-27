@@ -24,15 +24,15 @@ buildExpired = false
   disableSpecial1stPost = true
   hidemeta = true
   ShowWordCount = false
-  defaultTheme = 'auto'
+  defaultTheme = 'dark'
 
   [params.profileMode]
     enabled = true
     title = 'Gabe Herman'
-    subtitle = 'Systems Engineer — state estimation, signal processing, ML'
-    imageUrl = '/images/profile.jpg'
-    imageWidth = 150
-    imageHeight = 150
+    subtitle = 'Systems & Autonomy Engineer'
+    imageUrl = 'images/profile.jpg'
+    imageWidth = 190
+    imageHeight = 190
     imageTitle = 'Gabe Herman'
     buttons = [
       { name = 'CV', url = 'cv' },
